@@ -1,0 +1,12 @@
+audio/
+audio_padded/
+clips/
+scenes_prepared/
+*.wav
+*.mp4
+timeline.json
+captions.ass
+clips_list.txt
+voice_list.txt
+__pycache__/
+*.pyc

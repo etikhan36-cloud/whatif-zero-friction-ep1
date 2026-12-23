@@ -1,0 +1,193 @@
+{
+  "title": "What If You Had Infinite IQ the Day Friction Disappeared?",
+  "thumbnail_hook": "ZERO GRIP?!",
+  "channel_style": "IFNation-inspired glossy black silhouette 2D animation with neon rim lighting",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 7.5,
+  "characters": {
+    "leo": "Glossy jet-black sphere-headed teen boy protagonist with thick crisp black outlines, bright white specular head shine, expressive white cartoon eyes/eyebrows/mouth, wearing a bright golden-yellow pullover hoodie with white drawstrings, dark cargo pants, black-and-white sneakers, and a glowing cyan wrench/gadget.",
+    "maya": "Glossy jet-black cartoon teen girl scientist with thick crisp outlines, bright white expressive eyes, long auburn-brown ponytail with glossy highlights, wearing a crisp white lab coat over a teal shirt, dark pants, and sneakers.",
+    "chloe": "Glossy jet-black cartoon teen girl best friend with thick crisp outlines, big expressive white eyes, wavy dark chestnut hair, silver hoop earrings, wearing a crimson red zip jacket over a dark shirt, jeans, and holding a glowing smartphone."
+  },
+  "youtube_description": "What if you woke up with infinite IQ on the exact morning Earth's friction vanished forever?\n\nAt 7:14 AM, your sneakers stop gripping the floor. Your shoelaces untie themselves. Cars glide sideways down every street like hockey pucks. Nails slide out of walls, knots unravel in seconds, and not a single brake on Earth works.\n\nWith infinite IQ, your brain rewrites the rules of survival in real time—using Newton's Third Law, atmospheric suction, geometric interlocking, and contactless magnetic eddy-current brakes.\n\nTHE REAL SCIENCE IN THIS EPISODE:\n• Atmospheric Pressure Suction: Sea-level air pressure is ~101.3 kPa (14.7 psi). Across a 10 cm suction pad, that pushes straight down with roughly 795 N—about 81 kg of force.\n• Frictionless Slope Acceleration: On just a 2° downhill grade, gravity gives an object a ≈ 0.34 m/s² acceleration. With zero friction, a bus reaches ~74 km/h (46 mph) in one minute and never stops speeding up.\n• Eddy-Current Magnetic Braking (Lenz's Law): Moving a conductor like copper past a strong magnet induces swirling electrical currents that create an opposing magnetic field—slowing it down with zero physical contact (used on real roller coasters and bullet trains).\n• Newton's Third Law: Without ground grip, propulsion works by throwing mass backward—just like rockets in space.\n\nWould you survive a week without friction? Tell us the FIRST thing you'd invent in the comments!\n\n#whatif #infiniteiq #animation #science #physics",
+  "tags": [
+    "what if",
+    "infinite iq",
+    "what if friction disappeared",
+    "animated story",
+    "science what if",
+    "physics explained",
+    "2d animation",
+    "stickman story"
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "chapter": "The Glitch at 7:14 AM",
+      "sfx": ["alarm_beep", "whoosh_slip"],
+      "motion": "zoom_in_fast",
+      "narration": "At seven fourteen AM, you step out of bed—and your left foot forgets how to stop. You glide straight across your room like a hockey puck and bump into the doorframe. Zero squeak. Zero grip. Beside you, your shoelaces quietly untie themselves and slither apart.",
+      "prompt_summary": "Leo in his golden-yellow hoodie gliding sideways across a neon-lit futuristic bedroom floor with startled wide white eyes, glowing blue slick shine under his sneakers, untied shoelaces floating, comic motion lines"
+    },
+    {
+      "id": "scene_02",
+      "chapter": "The Glitch at 7:14 AM",
+      "sfx": ["crash_distant", "glass_tink"],
+      "motion": "pan_right",
+      "narration": "Outside your window, the whole city is breaking physics. Cars drift sideways down Main Street like air-hockey discs. A golden retriever barks and scoots backward three feet from the recoil. Your phone screams an alert: zero surface friction detected globally. Stay still.",
+      "prompt_summary": "Dramatic neon dusk city street viewed from window: glossy black silhouette cars and a yellow school bus sliding sideways like hockey pucks across mirror-slick asphalt, glowing cyan streaks under tires, emergency red phone alert"
+    },
+    {
+      "id": "scene_03",
+      "chapter": "Infinite IQ Activates",
+      "sfx": ["sci_fi_chime", "power_up"],
+      "motion": "zoom_in_dramatic",
+      "narration": "Instantly, infinite IQ switches on behind your eyes like a million neon circuits. You understand the nightmare in one second. Friction isn't just shoe grip—it's the microscopic roughness holding modern life together. Without it, screws back out, nails slide from walls, and knots completely cease to exist.",
+      "prompt_summary": "Extreme close-up of Leo's glossy jet-black sphere head with bright white determined smirking eyes, swirling glowing cyan and magenta neon equations and atomic grid holograms exploding behind him"
+    },
+    {
+      "id": "scene_04",
+      "chapter": "Rule One: Geometry Beats Knots",
+      "sfx": ["zip_fast", "pop"],
+      "motion": "pan_left",
+      "narration": "Your hoodie strings slip loose, and a framed poster slides off the wall as its nail glides out like butter. Knots need friction to stay tight—so you skip knots. You bend two steel spring clips into interlocking hooks. Pure geometry. Solid metal can't pass through itself.",
+      "prompt_summary": "Leo in his bedroom confidently snapping glowing cyan metallic interlocking hook clips onto his yellow hoodie drawstrings while framed posters and nails glide downward off the wall behind him"
+    },
+    {
+      "id": "scene_05",
+      "chapter": "Meeting Chloe & Maya",
+      "sfx": ["slide_squeak", "thud_soft"],
+      "motion": "zoom_out",
+      "narration": "Screaming echoes down the hall. Your best friend Chloe drifts past your door flat on her back, refusing to drop her phone. Behind her, your neighbor Maya—a brilliant engineer still in her lab coat—paddles forward with a clipboard like a canoe. Chloe yells, did someone wax the whole planet?",
+      "prompt_summary": "Neon-lit dark blue apartment hallway: Chloe in crimson jacket drifting flat on her back holding her glowing phone in panic, Maya in white lab coat paddling with a clipboard, Leo standing in doorway casually grinning"
+    },
+    {
+      "id": "scene_06",
+      "chapter": "Newton's Third Law Shoes",
+      "sfx": ["whoosh_air", "chime_idea"],
+      "motion": "pan_right",
+      "narration": "Rule two: if you can't push off the floor, push off the air. You raid the utility closet for two cordless leaf blowers and a CO2 extinguisher. Point backward, pull the trigger, and boom—you shoot cleanly down the hall. Newton's Third Law. Rockets don't need roads, and neither do you.",
+      "prompt_summary": "Action shot in dark blue corridor: Leo in yellow hoodie blasting backward with a glowing cyan-jet cordless leaf blower and CO2 extinguisher, zooming forward cleanly while Chloe and Maya watch with huge jaw-dropped white eyes"
+    },
+    {
+      "id": "scene_07",
+      "chapter": "Stopping Is Comedy",
+      "sfx": ["slam_cushion", "laugh_short"],
+      "motion": "zoom_in",
+      "narration": "Starting is easy. Stopping is chaos. Chloe aims her blower sideways, spins like a human beyblade, and glides straight into a beanbag chair. You need an anchor that works without sideways grip. Maya's eyes flash bright white. Wait—suction? You grin and snap your fingers. Exactly.",
+      "prompt_summary": "Funny scene: Chloe in crimson jacket spinning in a bright neon pink motion-trail vortex after blasting a leaf blower sideways, Maya in white lab coat snapping her fingers with an excited lightbulb smile"
+    },
+    {
+      "id": "scene_08",
+      "chapter": "The 81-Kilogram Air Secret",
+      "sfx": ["suction_pop", "power_hum"],
+      "motion": "pan_up",
+      "narration": "Earth's atmosphere still weighs a ton. Sea-level air slams straight down with over one hundred kilopascals of pressure. You slap two ten-centimeter rubber plunger cups onto the floor and seal the air out. Nearly eighty-one kilograms of pure atmospheric force pins each boot flat—no friction needed.",
+      "prompt_summary": "Dramatic close-up science diagram vibe: Leo pressing glowing cyan heavy-duty vacuum suction boots onto the floor, crisp neon blue downward air-pressure arrows showing immense weight locking the boots flat"
+    },
+    {
+      "id": "scene_09",
+      "chapter": "The First Walk Out",
+      "sfx": ["pop_pop", "hero_theme"],
+      "motion": "zoom_out_slow",
+      "narration": "Pop. Release. Slide. Stamp. In twelve minutes, all three of you have custom suction-anchor boots with thumb valves to break the seal. You push open the lobby door and step outside into a mirror-smooth city—watching an entire downtown turned into a glowing neon ice rink.",
+      "prompt_summary": "Epic wide 16:9 shot: Leo, Maya, and Chloe standing triumphantly outside a neon-lit building entrance wearing glowing cyan suction boots, looking out over a vast mirror-slick city street with drifting cars"
+    },
+    {
+      "id": "scene_10",
+      "chapter": "Citywide Comedy",
+      "sfx": ["splash_comedy", "clatter"],
+      "motion": "pan_left",
+      "narration": "Downtown is pure comedy. A waiter serves coffee by gently sliding mugs down the counter like curling stones. Soup noodles slip cleanly off forks. Nobody can turn a chrome doorknob—so people pop latches open with elbows and chewing-gum wedges. Chloe records it all at two percent battery.",
+      "prompt_summary": "Comedy montage street cafe: glossy black silhouette patrons watching soup and glowing coffee mugs slide across slick tables like curling stones, Chloe recording on her phone laughing"
+    },
+    {
+      "id": "scene_11",
+      "chapter": "The Hidden Danger",
+      "sfx": ["alarm_low", "metal_creak"],
+      "motion": "zoom_in_slow",
+      "narration": "Then Maya points upward, and her smile vanishes. Friction doesn't just hold shoelaces—it locks bolts inside bridges, streetlamps, and towers. Worse, gusts of wind never lose energy against rooftops anymore. Above the bay, giant steel signs vibrate, humming like guitar strings as rivets slowly glide free.",
+      "prompt_summary": "Tense atmospheric scene: Maya in white lab coat pointing urgently upward toward a towering neon-lit steel bridge where bolts and cables vibrate and slowly slide loose under a dark stormy sky"
+    },
+    {
+      "id": "scene_12",
+      "chapter": "The Two-Degree Nightmare",
+      "sfx": ["horn_blare", "rumble_build"],
+      "motion": "zoom_in_fast",
+      "narration": "Then a horn rips across the harbor. At the top of Harbor Hill, a ten-ton shuttle bus full of commuters slips past the curb. The slope is barely two degrees—almost flat. With zero friction, gravity drags it downhill nonstop at point three four meters per second squared. Sixty seconds means seventy-four kilometers per hour.",
+      "prompt_summary": "Dramatic uphill shot: a glowing red-and-blue city shuttle bus breaking loose at the top of a dark neon-lit hill, speedometer holographic warning flashing upward, passengers pressing wide white eyes to windows"
+    },
+    {
+      "id": "scene_13",
+      "chapter": "Straight Toward the Ocean",
+      "sfx": ["siren_echo", "whoosh_tense"],
+      "motion": "pan_right",
+      "narration": "At the bottom sits a weak guardrail with loose bolts—and thirty feet of black ocean water. Inside, the driver stomps the brakes. Zero friction means the brake pads kiss the rotors and do nothing. You run the math instantly: ninety-five seconds until impact.",
+      "prompt_summary": "High-tension wide view looking down Harbor Hill toward a dark ocean pier with a weak guardrail and neon harbor cranes; glowing red danger trajectory arrow sweeping from the speeding bus straight to the water"
+    },
+    {
+      "id": "scene_14",
+      "chapter": "Contactless Brakes",
+      "sfx": ["chime_fast", "blueprint_beep"],
+      "motion": "zoom_in",
+      "narration": "Rubber won't work. Rope won't work. So your brain jumps straight to bullet trains and roller coasters: eddy-current magnetic brakes. Slide a copper plate past a strong magnet, and Lenz's Law sparks swirling electrical currents inside the metal—creating an opposing magnetic drag that stops ten tons with zero physical contact.",
+      "prompt_summary": "Leo's glowing cyan hologram blueprint floating mid-air between Leo and Maya: stylized 2D diagram showing a thick copper plate passing bright red/blue horseshoe magnets with swirling neon eddy-current braking arrows"
+    },
+    {
+      "id": "scene_15",
+      "chapter": "The 60-Second Scavenge",
+      "sfx": ["spark_weld", "clang_metal"],
+      "motion": "pan_left",
+      "narration": "You split the team. Chloe blasts down the block with her leaf blower, raiding an audio shop for massive neodymium speaker magnets and copper flashing. Maya suction-stamps to the corner hydrant and cranks open a pressurized wall of water. You lock steel bike frames into a solid geometric wedge.",
+      "prompt_summary": "Split-energy action scene inside a neon electronics alley: Chloe carrying giant glowing speaker magnets and copper rolls on a sliding cart, Maya unlocking a glowing cyan pressurized fire hydrant blasting mist"
+    },
+    {
+      "id": "scene_16",
+      "chapter": "Building the Trap",
+      "sfx": ["hammer_clink", "electric_hum"],
+      "motion": "zoom_out",
+      "narration": "Fifty seconds left. You vacuum-lock copper plates straight across the lower lane and bolt stacked magnets along bumper height. Maya aims the roaring fire-hydrant stream uphill to add fluid drag. One catch: if the drifting bus misses center by even two feet, it shoots straight off the pier.",
+      "prompt_summary": "Wide dramatic shot at the base of Harbor Hill: Leo and Maya anchoring glowing copper rails and stacked neodymium magnets bolted into a geometric steel frame across the mirror-slick lane, neon sparks shimmering"
+    },
+    {
+      "id": "scene_17",
+      "chapter": "Into the Path",
+      "sfx": ["horn_close", "wind_rush"],
+      "motion": "shake_heavy",
+      "narration": "Twenty seconds. Headlights slice the dark mist as the bus rockets past fifty kilometers per hour. Chloe yells, it's drifting left! You pop your boot valve, blast your extinguisher sideways, and skate straight into its path—bracing a spare magnet inside a thick foam bumper.",
+      "prompt_summary": "Heart-pounding action angle: headlights of the giant sliding shuttle bus illuminating Leo in his yellow hoodie gliding sideways on cyan extinguisher jets, holding a glowing magnet-foam bumper right toward the bus corner"
+    },
+    {
+      "id": "scene_18",
+      "chapter": "Zero-Contact Braking",
+      "sfx": ["magnetic_hum_deep", "water_blast"],
+      "motion": "shake_medium",
+      "narration": "Your bumper nudges the drifting corner three degrees right—sliding the bus dead center between Maya's magnet rails. The copper roars with a deep electric hum. No sparks. No smoke. Pure invisible magnetic force fights ten tons of speed while Maya's water blast slams the windshield. Seventy. Forty. Twenty. Five.",
+      "prompt_summary": "Epic climax shot: the shuttle bus shooting between glowing cyan-and-magenta copper magnetic rails as swirling neon energy rings visibly slow it down, Maya firing a huge luminous water jet uphill in front of it"
+    },
+    {
+      "id": "scene_19",
+      "chapter": "Two Inches to Spare",
+      "sfx": ["stop_thud", "crowd_cheer"],
+      "motion": "zoom_in_slow",
+      "narration": "It taps your tire barrier two inches before the broken rail. Dead silence. Then every passenger erupts in cheers. You collapse onto your back on the mirror-slick asphalt, smiling up at the purple sky. Maya laughs so hard she accidentally slides three feet away and has to paddle back.",
+      "prompt_summary": "Emotional relief wide shot: the bus safely stopped inches from the neon-lit harbor guardrail, silhouettes cheering through windows, Leo lying back smiling on slick asphalt while Maya laughs beside him"
+    },
+    {
+      "id": "scene_20",
+      "chapter": "When Grip Returns",
+      "sfx": ["chime_warm", "heartbeat_soft"],
+      "motion": "zoom_out_slow",
+      "narration": "At sunrise, the world clicks. You feel it under your sneakers first—a tiny, rough scratch against concrete. Friction is back. Everyone stomps their feet and cheers like they won a championship. Chloe celebrates that her phone finally stays in her hand. Quietly, the neon math in your head fades away.",
+      "prompt_summary": "Warm golden-cyan sunrise over the harbor: Leo, Maya, and Chloe standing firmly on dry textured asphalt again, orange sunlight cutting through pink clouds, glowing confetti-like morning dust, happy smiling faces"
+    },
+    {
+      "id": "scene_21",
+      "chapter": "The Smartest Thing Left",
+      "sfx": ["warm_piano_end", "soft_pop"],
+      "motion": "zoom_in_very_slow",
+      "narration": "Walking home, Chloe groans—one shoelace is still untied. You kneel down with zero equations, zero steel hooks, and tie a crooked double knot by hand. Sometimes we hate the force that slows us down—until we remember friction lets us step forward and hold onto each other. So tell me: if friction vanished tomorrow, what's the first thing you'd invent?",
+      "prompt_summary": "Heartwarming closing shot: Leo kneeling on a sunlit sidewalk tying Chloe's red sneaker double-knot while Maya smiles warmly behind them, soft golden sunrise rim light and clean comic outlines"
+    }
+  ]
+}
