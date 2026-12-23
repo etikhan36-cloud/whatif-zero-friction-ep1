@@ -153,18 +153,20 @@ subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total,memory.free", "--fo
 print("FFmpeg:", shutil.which("ffmpeg"))
 
 # ---- Easy Controls (Tap to change on iPhone) ----
-SAVE_TO_GOOGLE_DRIVE = True   # @param {type:"boolean"}
+SAVE_TO_GOOGLE_DRIVE = True     # @param {type:"boolean"}
+CACHE_MODELS_ON_DRIVE = True    # @param {type:"boolean"}
+EPISODE_FOLDER = "WhatIf_ZeroFriction_Ep01"  # @param {type:"string"}
 GENERATE_MISSING_IMAGES = True  # @param {type:"boolean"}
-ANIMATE_WITH_LTX = True       # @param {type:"boolean"}
-BATCH_START = 1               # @param {type:"integer"}
-BATCH_END = 21                # @param {type:"integer"}
-OUTPUT_RESOLUTION = "1920x1080"  # @param ["1280x720", "1920x1080"]
+ANIMATE_WITH_LTX = True         # @param {type:"boolean"}
+BATCH_START = 1                 # @param {type:"integer"}
+BATCH_END = 7                   # @param {type:"integer"}
+OUTPUT_RESOLUTION = "1280x720"  # @param ["1280x720", "1920x1080"]
 LTX_MODEL_ID = "Lightricks/LTX-Video-0.9.5"  # @param ["Lightricks/LTX-Video-0.9.5", "Lightricks/LTX-Video"]
-LTX_DTYPE = "float16"         # @param ["float16", "bfloat16"]
-LTX_STEPS = 24                # @param {type:"integer"}
-LTX_FRAMES = 81               # @param [49, 65, 81, 97]
-LTX_WIDTH = 704               # @param [640, 704, 768]
-LTX_HEIGHT = 384              # @param [384, 416, 448]
+LTX_DTYPE = "float16"           # @param ["float16", "bfloat16"]
+LTX_STEPS = 20                  # @param {type:"integer"}
+LTX_FRAMES = 65                 # @param [49, 65, 81, 97]
+LTX_WIDTH = 704                 # @param [640, 704, 768]
+LTX_HEIGHT = 384                # @param [384, 416, 448]
 
 # Install packages
 pkgs = ["edge-tts", "numpy", "scipy", "pillow", "nest_asyncio", "imageio", "imageio-ffmpeg", "sentencepiece", "protobuf"]
@@ -174,14 +176,26 @@ if GENERATE_MISSING_IMAGES or ANIMATE_WITH_LTX:
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--upgrade"] + gpu_pkgs, check=True)
 subprocess.run(["apt-get", "-qq", "install", "-y", "fonts-dejavu-core", "fonts-liberation"], check=False)
 
-# Optional Google Drive persistence so batch renders never get lost on disconnect
+# Persistent Google Drive workspace + shared AI Model Cache (downloads models ONLY ONCE!)
+import os
 from pathlib import Path
 if SAVE_TO_GOOGLE_DRIVE:
     try:
         from google.colab import drive
         drive.mount("/content/drive")
-        WORK = Path("/content/drive/MyDrive/WhatIf_ZeroFriction_LTX")
-        print(f"Using Google Drive persistence: {WORK}")
+        DRIVE_ROOT = Path("/content/drive/MyDrive/WhatIf_Studio")
+        WORK = DRIVE_ROOT / "episodes" / EPISODE_FOLDER.strip()
+        if CACHE_MODELS_ON_DRIVE:
+            CACHE_DIR = DRIVE_ROOT / "AI_Models_Cache"
+            HF_CACHE = CACHE_DIR / "huggingface"
+            TORCH_CACHE = CACHE_DIR / "torch"
+            HF_CACHE.mkdir(parents=True, exist_ok=True)
+            TORCH_CACHE.mkdir(parents=True, exist_ok=True)
+            os.environ["HF_HOME"] = str(HF_CACHE)
+            os.environ["HUGGINGFACE_HUB_CACHE"] = str(HF_CACHE / "hub")
+            os.environ["TORCH_HOME"] = str(TORCH_CACHE)
+            print(f"Shared AI Model Cache ON (Drive): {HF_CACHE}")
+        print(f"Episode folder (Drive): {WORK}")
     except Exception as e:
         print(f"Drive mount skipped ({e}); using temporary /content workspace.")
         WORK = Path("/content/whatif_zero_friction_ltx")
