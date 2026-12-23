@@ -1,22 +1,23 @@
 # What If You Had Infinite IQ the Day Friction Disappeared?
 
-**Episode 01 — 16:9 YouTube Production Pack (~7 min, English)**
+**Episode 01 — 100% Google Colab Tesla T4 GPU Production Pack (No Videos Stored in GitHub)**
 
-## Contents
-- `build_episode.ipynb` — Google Colab **Tesla T4 GPU** notebook (parallel `edge-tts` voiceover, synced yellow/white word-highlighted captions, royalty-free procedural sci-fi BGM & SFX normalized to `-16 LUFS`, optional SDXL + IP-Adapter generation for missing 12 scenes, and GPU-accelerated `h264_nvenc` 1080p MP4 export).
-- `script_and_scenes.json` — Full 21-scene script (`1,003` words), verified physics citations, YouTube description, and tags.
-- `assets/` — 11 studio-quality 16:9 images (`1344×756`): character sheet, viral **`ZERO GRIP?!`** thumbnail, and 9 key hero scenes.
-- `zero_friction_episode_pack.zip` — All-in-one upload pack (`7.4 MB`) for Cell 2 in Colab.
-- `render_video.py` — Standalone CPU FFmpeg renderer fallback.
+## Notebooks
+1. **`build_episode_ltx_animated.ipynb` (Recommended — Full Real AI Animation!)**
+   - **Stage A:** SDXL + IP-Adapter creates missing 12 scene frames locked to `assets/character_sheet.jpg`
+   - **Stage B:** **Lightricks `LTX-Video-0.9.5` (Image-to-Video)** animates **all 21 scenes** into real moving video clips (`BATCH_START` / `BATCH_END` + Google Drive auto-resume!)
+   - **Stage C:** Parallel `edge-tts` English voiceover + word-highlighted yellow/white `.ass` captions + chapter badges
+   - **Stage D:** Royalty-free procedural sci-fi BGM & synced SFX (`-16 LUFS`)
+   - **Stage E:** GPU-accelerated `h264_nvenc` **1080p** (or **720p**) MP4 assembly with smooth boomerang loops → **direct download to iPhone!**
+2. `build_episode.ipynb` — Lighter fallback (SDXL keyframes + Ken Burns motion only).
 
-## Run on iPhone with Google Colab (T4 GPU)
-1. Open [Google Colab](https://colab.research.google.com/) in Safari/Chrome → **GitHub** tab → check **Include private repos** → sign in → pick **`etikhan36-cloud/whatif-zero-friction-ep1`** → **`build_episode.ipynb`**.
+## Easy iPhone Steps (Google Colab T4 GPU)
+1. Open [Google Colab](https://colab.research.google.com/) in Safari/Chrome → **GitHub** tab → check **Include private repos** → sign in → **`etikhan36-cloud/whatif-zero-friction-ep1`** → **`build_episode_ltx_animated.ipynb`**.
 2. Set **Runtime → Change runtime type → `T4 GPU`**.
-3. Tap **Runtime → Run all**:
-   - **Fastest (~2 min):** Set `GENERATE_MISSING_SCENES = False` in Cell 1.
-   - **Full T4 AI visuals (~8–10 min):** Keep `GENERATE_MISSING_SCENES = True` (uses SDXL + IP-Adapter conditioned on `assets/character_sheet.jpg`).
-4. In Cell 2, either:
-   - Add a **Colab Secret** named `GITHUB_TOKEN` (key icon on left sidebar) for automatic cloning, **OR**
-   - Download `zero_friction_episode_pack.zip` from this repo on your iPhone and upload it when Cell 2 asks.
-5. Cell 7 auto-downloads **`zero_friction_episode_01_1080p.mp4`** and **`thumbnail.jpg`**.
-6. Remember: **Runtime → Disconnect and delete runtime** when done!
+3. For free T4 quota safety, keep **`SAVE_TO_GOOGLE_DRIVE = True`** and run in batches if needed:
+   - Batch 1: `BATCH_START = 1`, `BATCH_END = 7`
+   - Batch 2: `BATCH_START = 8`, `BATCH_END = 14`
+   - Batch 3: `BATCH_START = 15`, `BATCH_END = 21`
+   *(Already-completed clips on Drive are skipped automatically!)*
+4. When Cell 8 finishes, your animated **`.mp4`** and **`thumbnail.jpg`** auto-download straight to your iPhone.
+5. Finish with **Runtime → Disconnect and delete runtime**.
