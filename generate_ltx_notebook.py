@@ -179,6 +179,11 @@ subprocess.run(["apt-get", "-qq", "install", "-y", "fonts-dejavu-core", "fonts-l
 # Persistent Google Drive workspace + shared AI Model Cache (downloads models ONLY ONCE!)
 import os
 from pathlib import Path
+# Fix HuggingFace xet + Google Drive FUSE safetensors 'header too large' corruption bug
+os.environ["HF_HUB_DISABLE_XET"] = "1"
+os.environ["HF_HUB_ENABLE_HF_TRANSFER"] = "0"
+os.environ["SAFETENSORS_FAST_GPU"] = "0"
+
 if SAVE_TO_GOOGLE_DRIVE:
     try:
         from google.colab import drive
@@ -297,14 +302,29 @@ if missing and GENERATE_MISSING_IMAGES:
         from diffusers import AutoencoderKL, StableDiffusionXLPipeline, DPMSolverMultistepScheduler
 
         print("Loading SDXL Base + fp16 VAE + IP-Adapter on T4 GPU...")
-        vae = AutoencoderKL.from_pretrained("madebyollin/sdxl-vae-fp16-fix", torch_dtype=torch.float16)
-        pipe = StableDiffusionXLPipeline.from_pretrained(
-            "stabilityai/stable-diffusion-xl-base-1.0",
-            vae=vae,
-            torch_dtype=torch.float16,
-            variant="fp16",
-            use_safetensors=True,
-        )
+        os.environ["HF_HUB_DISABLE_XET"] = "1"
+        try:
+            vae = AutoencoderKL.from_pretrained("madebyollin/sdxl-vae-fp16-fix", torch_dtype=torch.float16)
+            pipe = StableDiffusionXLPipeline.from_pretrained(
+                "stabilityai/stable-diffusion-xl-base-1.0",
+                vae=vae,
+                torch_dtype=torch.float16,
+                variant="fp16",
+                use_safetensors=True,
+            )
+        except Exception as sdxl_err:
+            print(f"Drive SDXL cache failed ({sdxl_err}). Retrying on local Colab SSD...")
+            local_cache = "/content/hf_local_cache"
+            os.makedirs(local_cache, exist_ok=True)
+            vae = AutoencoderKL.from_pretrained("madebyollin/sdxl-vae-fp16-fix", torch_dtype=torch.float16, cache_dir=local_cache)
+            pipe = StableDiffusionXLPipeline.from_pretrained(
+                "stabilityai/stable-diffusion-xl-base-1.0",
+                vae=vae,
+                torch_dtype=torch.float16,
+                variant="fp16",
+                use_safetensors=True,
+                cache_dir=local_cache,
+            )
         pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
         # Must load IP-Adapter BEFORE enable_model_cpu_offload()
         pipe.load_ip_adapter("h94/IP-Adapter", subfolder="sdxl_models", weight_name="ip-adapter_sdxl.bin")
@@ -366,9 +386,15 @@ motion_json = json.dumps(MOTION_PROMPTS, indent=2)
 
 CELL_LTX = code(
     f"# @title 4. Stage B — Animate Scenes with Real AI Motion (LTX-Video Image-to-Video on T4 GPU)\n"
-    f"import gc, time\n"
+    f"import gc, os, shutil, time\n"
+    f"from pathlib import Path\n"
     f"import numpy as np\n"
     f"from PIL import Image\n"
+    f"\n"
+    f"# Prevent HuggingFace xet + Google Drive FUSE safetensors 'header too large' bug\n"
+    f"os.environ['HF_HUB_DISABLE_XET'] = '1'\n"
+    f"os.environ['HF_HUB_ENABLE_HF_TRANSFER'] = '0'\n"
+    f"os.environ['SAFETENSORS_FAST_GPU'] = '0'\n"
     f"\n"
     f"MOTION_PROMPTS = {motion_json}\n"
     f"\n"
@@ -389,7 +415,25 @@ if todo and ANIMATE_WITH_LTX:
 
     dtype = torch.bfloat16 if LTX_DTYPE == "bfloat16" else torch.float16
     print(f"Loading {LTX_MODEL_ID} ({LTX_DTYPE}) with CPU offload for 15GB T4 VRAM...")
-    pipe = LTXImageToVideoPipeline.from_pretrained(LTX_MODEL_ID, torch_dtype=dtype)
+
+    try:
+        pipe = LTXImageToVideoPipeline.from_pretrained(LTX_MODEL_ID, torch_dtype=dtype)
+    except Exception as e:
+        print(f"Drive cache load failed ({e}). Switching to fast local Colab SSD cache...")
+        model_cache_path = os.environ.get("HF_HOME", "")
+        if model_cache_path and "AI_Models_Cache" in model_cache_path:
+            for path in list(Path(model_cache_path).rglob("*LTX-Video*")):
+                if path.is_dir():
+                    shutil.rmtree(path, ignore_errors=True)
+        local_cache = "/content/hf_local_cache"
+        os.makedirs(local_cache, exist_ok=True)
+        pipe = LTXImageToVideoPipeline.from_pretrained(
+            LTX_MODEL_ID,
+            torch_dtype=dtype,
+            cache_dir=local_cache,
+            force_download=True,
+        )
+
     pipe.enable_model_cpu_offload()
     if hasattr(pipe, "vae") and hasattr(pipe.vae, "enable_tiling"):
         try:
