@@ -168,9 +168,9 @@ LTX_FRAMES = 65                 # @param [49, 65, 81, 97]
 LTX_WIDTH = 704                 # @param [640, 704, 768]
 LTX_HEIGHT = 384                # @param [384, 416, 448]
 
-# Install packages
-pkgs = ["edge-tts", "numpy", "scipy", "pillow", "nest_asyncio", "imageio", "imageio-ffmpeg", "sentencepiece", "protobuf"]
-subprocess.run([sys.executable, "-m", "pip", "install", "-q"] + pkgs, check=True)
+# Install packages (protobuf>=7.36.1 matches latest sentencepiece gencode on Colab Python 3.13)
+pkgs = ["edge-tts", "numpy", "scipy", "pillow", "nest_asyncio", "imageio", "imageio-ffmpeg", "sentencepiece", "protobuf>=7.36.1"]
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--upgrade"] + pkgs, check=True)
 if GENERATE_MISSING_IMAGES or ANIMATE_WITH_LTX:
     gpu_pkgs = ["diffusers", "transformers", "accelerate", "safetensors"]
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--upgrade"] + gpu_pkgs, check=True)
