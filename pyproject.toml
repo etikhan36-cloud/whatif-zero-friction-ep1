@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colab-anim-studio"
+version = "0.1.0"
+description = "Free Google Colab T4 GPU pipeline helpers for character-consistent animated storytelling (episode schema validation, word-highlighted ASS captions, and notebook syntax verification)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "etikhan36-cloud"}
+]
+keywords = ["colab", "t4-gpu", "animation", "ltx-video", "sdxl", "subtitles", "ass", "youtube"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.optional-dependencies]
+colab = [
+    "edge-tts",
+    "numpy",
+    "scipy",
+    "pillow",
+    "nest_asyncio",
+    "imageio",
+    "imageio-ffmpeg",
+    "sentencepiece",
+    "protobuf>=7.36.1",
+]
+ai = [
+    "diffusers",
+    "transformers",
+    "accelerate",
+    "safetensors",
+]
+
+[project.urls]
+Homepage = "https://github.com/etikhan36-cloud/whatif-zero-friction-ep1"
+Repository = "https://github.com/etikhan36-cloud/whatif-zero-friction-ep1"
+Issues = "https://github.com/etikhan36-cloud/whatif-zero-friction-ep1/issues"
+
+[project.scripts]
+colab-anim-check = "colab_anim_studio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

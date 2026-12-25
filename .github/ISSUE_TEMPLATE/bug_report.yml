@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a Colab error, notebook crash, or package bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Briefly describe the error or unexpected behavior.
+    validations:
+      required: true
+  - type: dropdown
+    id: notebook
+    attributes:
+      label: Which file were you running?
+      options:
+        - build_episode_ltx_animated.ipynb
+        - build_episode.ipynb
+        - colab_anim_studio CLI/library
+    validations:
+      required: true
+  - type: input
+    id: cell
+    attributes:
+      label: Cell number / step
+      placeholder: e.g. Cell 4 (Stage B — LTX-Video)
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output / traceback
+      render: text
